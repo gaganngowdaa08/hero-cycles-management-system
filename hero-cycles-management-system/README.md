@@ -8,7 +8,7 @@
 
 ```bash
 git clone https://github.com/gaganngowdaa08/hero-cycles-management-system.git
-cd hero-cycles-management-system
+cd hero-cycles-management-system/hero-cycles-management-system
 docker compose up --build -d
 ```
 
