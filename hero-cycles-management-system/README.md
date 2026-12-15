@@ -18,6 +18,47 @@ Stop the app with `docker compose down` (keeps data). **Do not use `docker compo
 
 **Troubleshooting:** If host ports 5195 or 8095 are occupied, change the left side of the relevant `ports` mapping in `docker-compose.yml`. Docker's first build needs internet access and may take longer than subsequent starts. To inspect problems, run `docker compose ps` and `docker compose logs --tail=100 backend`.
 
+## Application Screenshots
+
+Screenshots from a local demonstration of the application. Displayed records and stock levels may differ on a fresh installation.
+
+### Dashboard
+
+Operations overview, stock alerts and confirmed order statistics.
+
+![Dashboard](screenshots/dashboard.png)
+
+### Cycle Configurator & Dynamic Pricing
+
+Model selection, component quantities, frame colours and itemized pricing.
+
+![Cycle Configurator & Dynamic Pricing](screenshots/configurator.png)
+
+### Quotation Management
+
+Customer quotations and confirmed orders.
+
+![Quotation Management](screenshots/quotations.png)
+
+### Inventory Management
+
+Component stock, godown quantities and reorder levels.
+
+![Inventory Management](screenshots/inventory.png)
+
+### Promotions & Coupons
+
+Fixed and percentage discounts, eligibility and campaign validity.
+
+![Promotions & Coupons](screenshots/promotions.png)
+
+### Product & Component Catalog
+
+Cycle models, bill of materials and reusable components.
+
+![Product & Component Catalog](screenshots/catalog.png)
+
+
 ## Demo scope and safety
 
 This is an illustrative assignment/demo with sample models, sample prices and configurable demo tax assumptions — it is not connected to official Hero Cycles sales systems. On a new machine, Docker initializes a **new local database** from `database/schema.sql`; your current laptop's personal quotation records are not included.
