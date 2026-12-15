@@ -1,0 +1,2 @@
+Recommended: from the project root, run `docker compose up --build`.
+Without Docker, install Java 21 and Maven, then run `mvn spring-boot:run` in this folder.

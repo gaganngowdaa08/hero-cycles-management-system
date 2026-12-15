@@ -1,0 +1,25 @@
+# Dependency/build outputs
+node_modules/
+dist/
+target/
+*.class
+# Developer secrets and local state
+.env
+.env.*
+!.env.example
+*.log
+cloudflare*.log
+*.sql.bak
+*backup*.sql
+*.dump
+*.sqlite
+*.db
+.htpasswd
+deployment/
+# Editors/OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+# Misc
+coverage/
